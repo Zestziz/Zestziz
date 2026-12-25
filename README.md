@@ -50,7 +50,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 </tr>
 <tr>
 <td><b>⚙️ Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,dotnet,actix&theme=dark" height="40" alt="Node.js, Express, NestJS, .NET, Actix" /></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,dotnet,laravel,actix&theme=dark" height="40" alt="Node.js, Express, NestJS, .NET, Actix" /></td>
 </tr>
 <tr>
 <td><b>📱 App Dev</b></td>
