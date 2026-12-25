@@ -212,4 +212,4 @@ $ exit 0   # GAME OVER? Nah — INSERT COIN TO CONTINUE 🪙
 
 </div>
 
-<p align="center"><sub>Emon :3 · <a href="https://www.gitskins.com/readme-generator?template=community-night-shift-zckz">Night Shift</a> template by <a href="https://www.gitskins.com/creators/Avijit010325">@Avijit010325</a></sub></p>
+
