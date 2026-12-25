@@ -42,7 +42,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 <table>
 <tr>
 <td><b>🧠 Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=html,css,js,ts,rust,cs,lua,python&theme=dark" height="40" alt="HTML, CSS, JavaScript, TypeScript, Rust, C#, Luau" /></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,js,ts,rust,cs,lua,python,php&theme=dark" height="40" alt="HTML, CSS, JavaScript, TypeScript, Rust, C#, Luau" /></td>
 </tr>
 <tr>
 <td><b>🌐 Frontend</b></td>
