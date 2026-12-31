@@ -35,7 +35,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 <a name="skills"></a>
 
-## ⚔️ `> cat inventory.txt` — Skill Tree
+## ⚔️ Skill Tree
 
 <div align="center">
 
