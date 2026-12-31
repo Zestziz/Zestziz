@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="150" viewBox="0 0 460 150">
+<rect width="460" height="150" rx="14" fill="#0d1117"/>
+<path d="M0 125H460" stroke="#263847"/>
+<text x="22" y="57" fill="#00ff91" font-family="system-ui,sans-serif" font-weight="700" font-size="27">Gymtrainer.ai</text>
+<text x="23" y="83" fill="#c9d1d9" font-family="system-ui,sans-serif" font-size="13">Voice-guided fitness plans</text>
+<path d="M24 125h40l8-12 10 23 10-31 11 35 9-15h42" fill="none" stroke="#00f0ff" stroke-width="2"/>
+<g transform="translate(345 75) rotate(-25)" fill="#00ff91"><rect x="-32" y="-5" width="64" height="10" rx="4"/><rect x="-39" y="-23" width="13" height="46" rx="4"/><rect x="-48" y="-16" width="9" height="32" rx="3"/><rect x="26" y="-23" width="13" height="46" rx="4"/><rect x="39" y="-16" width="9" height="32" rx="3"/></g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="150" viewBox="0 0 460 150">
+<rect width="460" height="150" rx="14" fill="#0d1117"/>
+<text x="22" y="57" fill="#00f0ff" font-family="system-ui,sans-serif" font-weight="700" font-size="27">Chess-Verse</text>
+<text x="23" y="83" fill="#c9d1d9" font-family="system-ui,sans-serif" font-size="13">Single-player chess</text>
+<path d="M22 125h145" stroke="#ff00e5" stroke-width="2"/>
+<g transform="translate(292 19)" fill="#203d4a"><path d="M0 0h28v28H0zm56 0h28v28H56zM28 28h28v28H28zm56 0h28v28H84zM0 56h28v28H0zm56 0h28v28H56zM28 84h28v28H28zm56 0h28v28H84z"/></g>
+<path d="M329 105h48l-4-10h-40zm6-15h36l-4-9 4-23-13-18-17-5-5 12 12 3-20 19 10 6z" fill="#00f0ff" stroke="#0d1117" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="350" cy="46" r="2.5" fill="#0d1117"/>
+</svg>
