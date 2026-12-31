@@ -202,11 +202,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 </div>
 
-```bash
-$ echo "There is no spoon. Only code." | lolcat
-$ node -e "console.log('Hello, World! 🧠')"
-$ exit 0   # GAME OVER? Nah — INSERT COIN TO CONTINUE 🪙
-```
+<p align="center">There is no spoon. Only code. 🪙</p>
 
 <div align="center">
 
