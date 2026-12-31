@@ -114,7 +114,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 <a name="projects"></a>
 
-## 🗂️ `> ls ./projects`
+## 🗂️ Projects
 
 <div align="center">
 
