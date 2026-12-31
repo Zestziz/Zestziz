@@ -137,7 +137,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 ---
 
-## 🐍 `> ./snake.exe --eat=contributions`
+## 🐍 Contribution Snake
 
 <div align="center">
 
