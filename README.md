@@ -178,7 +178,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 ---
 
-## 🎧 `> now_playing --mode=focus`
+## 🎧 Focus Music
 
 <div align="center">
 
