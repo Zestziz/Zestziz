@@ -152,7 +152,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 <a name="quests"></a>
 
-## 🎯 `> cat current_quests.log`
+## 🎯 Current Quests
 
 ```diff
 + [ACTIVE]    🎮 Building: Games with Roblox Studio, Unity & Godot
