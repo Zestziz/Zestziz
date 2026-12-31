@@ -154,11 +154,11 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 <div align="center">
 
-<img src="./assets/weekly-activity.svg" width="560" alt="Public commits in the last 7 days by repository language" />
+<img src="./assets/weekly-activity.svg" width="560" alt="Changed lines in the last 7 days by file language" />
 
 </div>
 
-Counts my commits on the default branches of public, non-fork repositories over the last 7 days. Languages are based on each repository's primary language. Updated daily by GitHub Actions.
+Shows additions and deletions in my commits on the default branches of public, non-fork repositories over the last 7 days, grouped by file extension. Includes documentation and configuration files. Updated daily by GitHub Actions.
 
 ---
 
