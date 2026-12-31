@@ -127,7 +127,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 ---
 
-## 📈 `> tail -f /var/log/commits.log`
+## 📈 Contribution Activity
 
 <div align="center">
 
