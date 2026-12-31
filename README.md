@@ -102,7 +102,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 ---
 
-## 🏆 `> unlock --achievements`
+## 🏆 Achievements
 
 <div align="center">
 
