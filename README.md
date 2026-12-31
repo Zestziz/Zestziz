@@ -154,14 +154,17 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 ## 🎯 Current Quests
 
-```diff
-+ [ACTIVE]    🎮 Building: Games with Roblox Studio, Unity & Godot
-+ [ACTIVE]    🌐 Building: Full-stack web apps with Next.js & NestJS
-+ [ACTIVE]    📱 Building: Mobile apps with React Native & Expo
-! [PENDING]   🏗️ Goal: DSA & Competitive Programming
-! [PENDING]   🧠 Later: AI/ML & Deep Learning
-- [LOCKED]    👑 Boss Fight: Land a dream role as a developer
-```
+**Building now**
+- 🎮 Games with Roblox Studio, Unity and Godot
+- 🌐 Full-stack web apps with Next.js and NestJS
+- 📱 Mobile apps with React Native and Expo
+
+**Up next**
+- 🏗️ Data structures, algorithms and competitive programming
+- 🧠 AI/ML and deep learning
+
+**Long-term goal**
+- 👑 Land a dream developer role
 
 <div align="center">
 
