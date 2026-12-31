@@ -18,7 +18,7 @@ Hey, I'm Emon. I build web apps, mobile apps and games. I use React Native and E
 | Area | What I use |
 | --- | --- |
 | Languages | HTML, CSS, JavaScript, TypeScript, Rust, C#, Luau, Python, PHP |
-| Frontend | React, Next.js, Tailwind CSS, Bootstrap |
+| Frontend | React, Next.js, Three.js, Tailwind CSS, Bootstrap |
 | Backend | Node.js, Express, NestJS, .NET, Laravel, Actix |
 | Mobile | React Native, Expo |
 | Games | Roblox Studio, Unity, Godot |
