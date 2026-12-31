@@ -158,7 +158,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 </div>
 
-Shows additions and deletions in my commits on the default branches of public, non-fork repositories over the last 7 days, grouped by file extension. Includes documentation and configuration files. Updated daily by GitHub Actions.
+Shows additions and deletions in my commits on the default branches of public, non-fork repositories over the last 7 days, grouped by file extension. Includes documentation and configuration files. Rust and C# stay visible at zero when there are no changes that week. Updated daily by GitHub Actions.
 
 ---
 

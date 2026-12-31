@@ -117,8 +117,14 @@ def main():
             counts.update(result)
     total_commits = len(work)
 
+    render(now, total_commits, counts)
+
+
+def render(now, total_commits, counts):
     total_lines = sum(counts.values())
     rows = counts.most_common()
+    # Keep these skill languages visible even when the week has no changes.
+    rows.extend((language, 0) for language in ("Rust", "C#") if not counts.get(language))
     height = 106 + max(1, len(rows)) * 30
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="560" height="{height}" viewBox="0 0 560 {height}" role="img">',
@@ -129,12 +135,10 @@ def main():
         f'<text x="20" y="52" font-size="12" fill="#c9d1d9">{total_commits} public commits · {total_lines:,} changed lines · last 7 days</text>',
         f'<text x="20" y="69" font-size="10" fill="#8b949e">Updated {now:%Y-%m-%d} UTC · additions + deletions</text>',
     ]
-    if not rows:
-        parts.append('<text x="20" y="98" font-size="13" fill="#c9d1d9">No changed text lines this week.</text>')
     for i, (language, count) in enumerate(rows):
         y = 82 + 30 * i
-        percent = 100 * count / total_lines
-        width = max(2, round(220 * percent / 100))
+        percent = 100 * count / total_lines if total_lines else 0
+        width = max(2, round(220 * percent / 100)) if count else 0
         parts.extend([
             f'<text x="20" y="{y + 14}" font-size="12" fill="#c9d1d9">{html.escape(language)}</text>',
             f'<rect x="160" y="{y}" width="220" height="17" rx="5" fill="#212936"/>',
