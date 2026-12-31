@@ -190,7 +190,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 <a name="connect"></a>
 
-## 📡 `> ping --connect`
+## 📡 Connect
 
 <div align="center">
 
