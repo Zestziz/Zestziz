@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="196" viewBox="0 0 560 196" role="img">
+<title>Weekly GitHub coding activity</title>
+<rect width="560" height="196" rx="12" fill="#0d1117"/>
+<g font-family="system-ui, sans-serif">
+<text x="20" y="30" font-size="18" font-weight="700" fill="#00ff91">Weekly coding activity</text>
+<text x="20" y="53" font-size="12" fill="#c9d1d9">101 public commits · last 7 days · updated 2026-12-31 UTC</text>
+<text x="20" y="90" font-size="12" fill="#c9d1d9">TypeScript</text>
+<rect x="160" y="75" width="270" height="18" rx="5" fill="#212936"/>
+<rect x="160" y="75" width="171" height="18" rx="5" fill="#00f0ff"/>
+<text x="445" y="89" font-size="12" fill="#c9d1d9">64</text>
+<text x="20" y="122" font-size="12" fill="#c9d1d9">Other</text>
+<rect x="160" y="107" width="270" height="18" rx="5" fill="#212936"/>
+<rect x="160" y="107" width="64" height="18" rx="5" fill="#00f0ff"/>
+<text x="445" y="121" font-size="12" fill="#c9d1d9">24</text>
+<text x="20" y="154" font-size="12" fill="#c9d1d9">JavaScript</text>
+<rect x="160" y="139" width="270" height="18" rx="5" fill="#212936"/>
+<rect x="160" y="139" width="35" height="18" rx="5" fill="#00f0ff"/>
+<text x="445" y="153" font-size="12" fill="#c9d1d9">13</text>
+</g></svg>

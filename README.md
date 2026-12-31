@@ -141,6 +141,18 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 ---
 
+## 📅 Weekly Coding Activity
+
+<div align="center">
+
+<img src="./assets/weekly-activity.svg" width="560" alt="Public commits in the last 7 days by repository language" />
+
+</div>
+
+Counts my commits on the default branches of public, non-fork repositories over the last 7 days. Languages are based on each repository's primary language. Updated daily by GitHub Actions.
+
+---
+
 ## 📈 Contribution Activity
 
 <div align="center">
