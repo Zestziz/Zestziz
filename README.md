@@ -47,7 +47,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 <tr>
 <td><b>🌐 Frontend</b></td>
 <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=dark" height="40" alt="React, Next.js, Tailwind CSS, Bootstrap" />
-<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" /></td>
+<img src="./assets/threejs.svg" height="40" width="40" alt="Three.js" /></td>
 </tr>
 <tr>
 <td><b>⚙️ Backend</b></td>
