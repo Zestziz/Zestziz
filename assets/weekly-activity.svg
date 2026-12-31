@@ -3,36 +3,36 @@
 <rect width="560" height="406" rx="12" fill="#0d1117"/>
 <g font-family="system-ui, sans-serif">
 <text x="20" y="30" font-size="18" font-weight="700" fill="#00ff91">Weekly coding activity</text>
-<text x="20" y="52" font-size="12" fill="#c9d1d9">103 public commits · 20,810 changed lines · last 7 days</text>
+<text x="20" y="52" font-size="12" fill="#c9d1d9">104 public commits · 20,990 changed lines · last 7 days</text>
 <text x="20" y="69" font-size="10" fill="#8b949e">Updated 2026-12-31 UTC · additions + deletions</text>
 <text x="20" y="96" font-size="12" fill="#c9d1d9">JSON</text>
 <rect x="160" y="82" width="220" height="17" rx="5" fill="#212936"/>
-<rect x="160" y="82" width="127" height="17" rx="5" fill="#00f0ff"/>
-<text x="392" y="95" font-size="11" fill="#c9d1d9">12,004 · 57.7%</text>
+<rect x="160" y="82" width="126" height="17" rx="5" fill="#00f0ff"/>
+<text x="392" y="95" font-size="11" fill="#c9d1d9">12,004 · 57.2%</text>
 <text x="20" y="126" font-size="12" fill="#c9d1d9">TypeScript</text>
 <rect x="160" y="112" width="220" height="17" rx="5" fill="#212936"/>
 <rect x="160" y="112" width="46" height="17" rx="5" fill="#00f0ff"/>
-<text x="392" y="125" font-size="11" fill="#c9d1d9">4,344 · 20.9%</text>
+<text x="392" y="125" font-size="11" fill="#c9d1d9">4,344 · 20.7%</text>
 <text x="20" y="156" font-size="12" fill="#c9d1d9">JavaScript</text>
 <rect x="160" y="142" width="220" height="17" rx="5" fill="#212936"/>
 <rect x="160" y="142" width="25" height="17" rx="5" fill="#00f0ff"/>
-<text x="392" y="155" font-size="11" fill="#c9d1d9">2,346 · 11.3%</text>
+<text x="392" y="155" font-size="11" fill="#c9d1d9">2,346 · 11.2%</text>
 <text x="20" y="186" font-size="12" fill="#c9d1d9">Markdown</text>
 <rect x="160" y="172" width="220" height="17" rx="5" fill="#212936"/>
-<rect x="160" y="172" width="10" height="17" rx="5" fill="#00f0ff"/>
-<text x="392" y="185" font-size="11" fill="#c9d1d9">902 · 4.3%</text>
+<rect x="160" y="172" width="9" height="17" rx="5" fill="#00f0ff"/>
+<text x="392" y="185" font-size="11" fill="#c9d1d9">906 · 4.3%</text>
 <text x="20" y="216" font-size="12" fill="#c9d1d9">CSS</text>
 <rect x="160" y="202" width="220" height="17" rx="5" fill="#212936"/>
 <rect x="160" y="202" width="9" height="17" rx="5" fill="#00f0ff"/>
 <text x="392" y="215" font-size="11" fill="#c9d1d9">857 · 4.1%</text>
-<text x="20" y="246" font-size="12" fill="#c9d1d9">SVG</text>
+<text x="20" y="246" font-size="12" fill="#c9d1d9">Python</text>
 <rect x="160" y="232" width="220" height="17" rx="5" fill="#212936"/>
 <rect x="160" y="232" width="2" height="17" rx="5" fill="#00f0ff"/>
-<text x="392" y="245" font-size="11" fill="#c9d1d9">137 · 0.7%</text>
-<text x="20" y="276" font-size="12" fill="#c9d1d9">Python</text>
+<text x="392" y="245" font-size="11" fill="#c9d1d9">203 · 1.0%</text>
+<text x="20" y="276" font-size="12" fill="#c9d1d9">SVG</text>
 <rect x="160" y="262" width="220" height="17" rx="5" fill="#212936"/>
 <rect x="160" y="262" width="2" height="17" rx="5" fill="#00f0ff"/>
-<text x="392" y="275" font-size="11" fill="#c9d1d9">88 · 0.4%</text>
+<text x="392" y="275" font-size="11" fill="#c9d1d9">198 · 0.9%</text>
 <text x="20" y="306" font-size="12" fill="#c9d1d9">Extensionless</text>
 <rect x="160" y="292" width="220" height="17" rx="5" fill="#212936"/>
 <rect x="160" y="292" width="2" height="17" rx="5" fill="#00f0ff"/>
