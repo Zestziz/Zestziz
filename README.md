@@ -120,11 +120,20 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 <a href="https://github.com/Zestziz/Gym-AI"><img src="./assets/gym-showcase.svg" width="400" alt="Gymtrainer.ai — voice-guided fitness plans" /></a>
 <a href="https://github.com/Zestziz/Chess-Verse"><img src="./assets/chess-showcase.svg" width="400" alt="Chess-Verse — single-player chess" /></a>
+<a href="https://github.com/Zestziz/ZestIz-chatapp"><img src="./assets/chat-showcase.svg" width="400" alt="ZestIz Chat" /></a>
 
 </div>
 
-- [**Gymtrainer.ai**](https://github.com/Zestziz/Gym-AI) — Voice-led workout and nutrition planning with Next.js, Vapi, Gemini, Clerk and Convex.
-- [**Chess-Verse**](https://github.com/Zestziz/Chess-Verse) — Single-player chess with a simple bot, built with Next.js, TypeScript and chess.js.
+- [**Gymtrainer.ai**](https://github.com/Zestziz/Gym-AI) — Voice-led workout and nutrition planning with Next.js, Vapi, Gemini, Clerk and Convex. [Live demo](https://gym-ai-smoky.vercel.app/)
+- [**Chess-Verse**](https://github.com/Zestziz/Chess-Verse) — Single-player chess with a simple bot, built with Next.js, TypeScript and chess.js. [Live demo](https://chess-verse-mu.vercel.app/)
+
+- [**ZestIz Chat**](https://github.com/Zestziz/ZestIz-chatapp) — Chat application. [Live demo](https://zestiz-chatapp.onrender.com/)
+
+---
+
+## 💼 Workplace Showcase
+
+- [**Creative Zone IT**](https://creativezoneit.com/) — Company website and workplace project showcase.
 
 ---
 
