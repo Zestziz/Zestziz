@@ -89,7 +89,7 @@ I'm Emon. I build full-stack web apps, mobile apps with React Native and Expo, a
 
 <a name="stats"></a>
 
-## 📊 `> ./stats --player=zestziz`
+## 📊 GitHub Stats
 
 <div align="center">
 
